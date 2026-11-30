@@ -5,10 +5,10 @@ title: LazySwipe Privacy Policy
 
 # LazySwipe Privacy Policy
 
-**Effective date:** 30 November 2026
-**App:** LazySwipe (Android, package name `com.lazyswipe.app`)
-**Developer:** Art Emmanuel Ilustrisimo
-**Contact:** ilustrisimoart16@gmail.com
+- **Effective date:** 30 November 2026
+- **App:** LazySwipe (Android, package name `com.lazyswipe.app`)
+- **Developer:** Art Emmanuel Ilustrisimo
+- **Contact:** ilustrisimoart16@gmail.com
 
 LazySwipe lets you turn pages in reading apps (manga, manhua, light novels and similar) with your
 voice. You say the wake word "Swiper", then a direction such as "right", and LazySwipe sends a swipe to the
